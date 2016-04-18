@@ -11,7 +11,7 @@
 
  ##18 - April
 * Installed the Energia environment in CComposer, allowing the use of much better development and debug tools
-* Installed the IT RF Studio, for sniffing the ziggbe transmissions.
+* Installed the IT RF Studio, for sniffing the zigbee transmissions.
 * Studied the Contiky cc2420 driver, and its interface.
 * The radio is still not working, but it's getting there.
 * The SPI seems to be working, but needs more testing.
