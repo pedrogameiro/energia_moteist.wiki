@@ -1,6 +1,6 @@
 #RS Log book
 
- ##4 - April
+##4 - April
 * Installed TI energia and the msp430 development enviroment.
 * Refactored previous code.
 * Read the TI energia docs about their build process, third party hardware support and lib development.
@@ -9,7 +9,7 @@
 * Created a new Lib "radio" to allow access to the moteist Zigbee.
 * Started adapting the radio lib to be independent from the moteIST version.
 
- ##18 - April
+##18 - April
 * Installed the Energia environment in CComposer, allowing the use of much better development and debug tools
 * Installed the IT RF Studio, for sniffing the zigbee transmissions.
 * Studied the Contiky cc2420 driver, and its interface.
