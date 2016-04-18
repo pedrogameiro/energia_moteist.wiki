@@ -9,5 +9,9 @@
 * Created a new Lib "radio" to allow access to the moteist Zigbee.
 * Started adapting the radio lib to be independent from the moteIST version.
 
-
- 
+ ##18 - April
+* Installed the Energia environment in CComposer, allowing the use of much better development and debug tools
+* Installed the IT RF Studio, for sniffing the ziggbe transmissions.
+* Studied the Contiky cc2420 driver, and its interface.
+* The radio is still not working, but it's getting there.
+* The SPI seems to be working, but needs more testing.
