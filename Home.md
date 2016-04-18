@@ -1,6 +1,6 @@
 #RS Log book
-##4 - April
 
+ ##4 - April
 * Installed TI energia and the msp430 development enviroment.
 * Refactored previous code.
 * Read the TI energia docs about their build process, third party hardware support and lib development.
