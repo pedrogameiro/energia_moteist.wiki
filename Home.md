@@ -12,10 +12,10 @@
 ##18 - April
 * Installed the Energia environment in CComposer, allowing the use of much better development and debug tools
 * Installed the IT RF Studio, for sniffing the zigbee transmissions.
-* Studied the Contiky cc2420 driver, and its interface.
+* Studied the Contiky cc2420 driver, and it's interface.
 * The radio is still not working, but it's getting there.
 * The SPI seems to be working, but needs more testing.
 
 ##26 - April
-* The radio is now working, but the it's lib interface still needs some work, specially regarding the 0413 port.
+* The radio is now working, but the lib's interface still needs some work, specially regarding the 0413 port.
 * Created a new lib for accessing the SPI interface, based on the arduino lib.
