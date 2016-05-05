@@ -19,3 +19,10 @@
 ##26 - April
 * The radio is now working, but the lib's interface still needs some work, specially regarding the 0413 port.
 * Created a new lib for accessing the SPI interface, based on the arduino lib.
+
+##2 - May
+* SPI lib is now working fully, but only has a standalone. There is some kind of collision between the lib and the rest of the energia framework.
+* The radio TX is working. RX still needs some more attention.
+
+##16 - May
+* The SPI lib is now complete. A forked SPI lib is no longer required, one can now use the standard, energia SPI lib, that is used with the other TI boards. 0413 still needs to be tested.    
