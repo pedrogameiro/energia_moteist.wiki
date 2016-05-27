@@ -25,4 +25,6 @@
 * The radio TX is working. RX still needs some more attention.
 
 ##16 - May
-* The SPI lib is now complete. A forked SPI lib is no longer required, one can now use the standard, energia SPI lib, that is used with the other TI boards. 0413 still needs to be tested.    
+* The SPI lib is now complete. A forked SPI lib is no longer required, one can now use the standard, energia SPI lib, that is used with the other TI boards. 0413 still needs to be tested.   
+##23 - May 
+* The radio now works, both RX and TX. Started cleaning up the library API. The API will be similar to the one provided in the contiki cc2420 driver. A more complex, but more flexible SPI lib, ported from the contikiOS, was added to the project. 
